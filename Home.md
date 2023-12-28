@@ -1,5 +1,5 @@
 ## Course Website
-*https://www.coursera.org/specializations/mathematics-for-machine-learning-and-data-science
+* https://www.coursera.org/specializations/mathematics-for-machine-learning-and-data-science
 * https://www.learnvern.com/machine-learning-course
 * https://www.freecodecamp.org/learn/machine-learning-with-python/
 * https://edube.org/learn/pe-1/python-essentials-1-module-1-2
