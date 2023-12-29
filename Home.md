@@ -29,3 +29,5 @@
 * https://github.com/
 * https://jsonviewer.stack.hu/
 * https://web.postman.co/
+## Online Chart
+* https://lucid.app/documents#/templates?folder_id=recent
