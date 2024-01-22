@@ -4,6 +4,7 @@
 * https://www.freecodecamp.org/learn/machine-learning-with-python/
 * https://edube.org/learn/pe-1/python-essentials-1-module-1-2
 * https://madewithml.com/
+* https://developers.google.com/machine-learning/crash-course
 
 ## Coding Website
 * https://exercism.org/users/sign_in
